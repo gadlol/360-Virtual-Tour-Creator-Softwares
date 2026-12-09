@@ -28,6 +28,7 @@ A curated, actively maintained list of the best **360° virtual tour creation to
 | Lapentor | https://lapentor.com/ | $25/mo | Mature platform |
 | SeekBeak | https://seekbeak.com/ | $11/mo | Interactive storytelling |
 | Simple Virtual Tour | https://simplevirtualtour.com/ | $79 One time<br>€0 ~ €49.99/mo | Self-hosted or Cloud (Free tier) |
+| Prewalk | https://prewalk.co/ | Free · $15/mo | Free tier (30 scenes, 8K); 16K and stereo VR on Pro |
 
 
 ## 🏢 Real Estate Virtual Tour Tools
