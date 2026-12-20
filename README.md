@@ -65,6 +65,7 @@ A curated, actively maintained list of the best **360° virtual tour creation to
 | Pano2VR | https://ggnome.com/pano2vr | 499€ One time fee <br> 30€/mo | Dev-oriented |
 | Krpano | https://krpano.com/ | €179+ | Highly customizable |
 | Panoweaver | https://www.easypano.com/ | Paid | Panorama stitching |
+| Robust Virtual Tour Builder | https://github.com/tobleron/robust-virtual-tour-builder | Free / self-hosted | Builds 360° tours from panoramas with hotspots and exports a static tour site |
 
 ## ⚠️ Low Activity / Niche Tools
 
@@ -87,7 +88,6 @@ These projects may be incomplete, experimental, or lack documentation and commun
 
 | Name | Link | Notes |
 |------|------|------|
-| Robust Virtual Tour Builder | https://github.com/tobleron/robust-virtual-tour-builder | Unclear scope, minimal documentation, likely experimental |
 
 
 ## 🧭 How to Choose the Right Tool
